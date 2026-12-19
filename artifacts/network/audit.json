@@ -1,0 +1,18 @@
+[
+  {
+    "pool": "hs300",
+    "observations": 211210,
+    "missing": 142,
+    "max_industry_mean": 7.771561172376096e-16,
+    "max_size_product": 2.3447910280083307e-15,
+    "max_nav_error": 1.199040866595169e-14
+  },
+  {
+    "pool": "zz500",
+    "observations": 351874,
+    "missing": 175,
+    "max_industry_mean": 7.401486830834377e-16,
+    "max_size_product": 3.3772268136178148e-15,
+    "max_nav_error": 1.2212453270876722e-14
+  }
+]

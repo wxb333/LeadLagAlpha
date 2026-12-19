@@ -1,0 +1,29 @@
+{
+  "stocks": 1377,
+  "rows": 2515411,
+  "calendar_start": "2017-10-09",
+  "calendar_end": "2025-12-31",
+  "calendar_days": 2002,
+  "hs300": {
+    "start": "2018-01-02",
+    "end": "2025-12-31",
+    "days": 1942,
+    "unique": 553,
+    "min_size": 300,
+    "max_size": 300,
+    "missing_close": 3266,
+    "industry_coverage": 0.9975128733264675,
+    "inactive": 3260
+  },
+  "zz500": {
+    "start": "2018-01-02",
+    "end": "2025-12-31",
+    "days": 1942,
+    "unique": 1147,
+    "min_size": 499,
+    "max_size": 500,
+    "missing_close": 6985,
+    "industry_coverage": 0.9981750377711568,
+    "inactive": 6981
+  }
+}

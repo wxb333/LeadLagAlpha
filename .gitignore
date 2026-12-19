@@ -1,0 +1,37 @@
+# Local workspace
+/archive/
+/data/
+/.*/
+!/.github/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*.log
+*.zip
+*.docx
+*.pdf
+*.pptx
+*.xlsx
+
+# Public research documents
+/*.md
+!/README.md
+!/NETWORK.md
+!/SIGNATURE.md
+!/PEER.md
+!/OPTIMIZATION.md
+
+# Report inputs only. Raw panels, scores and ledgers stay local.
+/artifacts/**
+!/artifacts/coverage.json
+!/artifacts/network/
+!/artifacts/network/audit.json
+!/artifacts/network/*.csv
+!/artifacts/network/peer/
+!/artifacts/network/peer/*.csv
+!/artifacts/network/signature/
+!/artifacts/network/signature/*.csv
+!/artifacts/network/signature/optimization/
+!/artifacts/network/signature/optimization/*.csv
